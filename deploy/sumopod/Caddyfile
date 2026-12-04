@@ -1,0 +1,13 @@
+# Replace api.bielsoft.id with your actual SUMOPOD VPS domain
+api.bielsoft.id {
+    encode gzip zstd
+    reverse_proxy backend:9001 {
+        header_up X-Real-IP {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+    }
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "DENY"
+    }
+}

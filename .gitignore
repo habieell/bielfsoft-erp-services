@@ -1,0 +1,46 @@
+# Binaries and executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build directories
+/bin/
+/build/
+/dist/
+
+# Go workspace
+/go.work
+/go.work.sum
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.prod.example
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp
+*.bak
+.DS_Store
+
+# Dependency management
+vendor/
+arraya-holding-hris-be-app
+.air.toml
+
+# additional
+/prompt
+all.sql
+all_db.sql

@@ -1,0 +1,3 @@
+DROP TABLE IF EXISTS sc_attendance.business_trip_reimbursement_attachments;
+DROP TABLE IF EXISTS sc_attendance.business_trip_reimbursement_items;
+DROP TABLE IF EXISTS sc_attendance.business_trip_reimbursements;
